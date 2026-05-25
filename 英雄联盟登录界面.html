@@ -1,0 +1,117 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<link rel="stylesheet" href="https://hnxx.oss-cn-shanghai.aliyuncs.com/static/teaching/game/css/bootstrap.min.css">
+<head>
+  <meta charset="UTF-8">
+  <title>登录英雄联盟</title>
+
+  <style>
+    video{
+      position: fixed;
+      right: 0px;
+      bottom: 0px;
+      min-width: 100%;
+      min-height: 100%;
+      height: auto;
+      width: auto;
+      /*加滤镜*/
+      /*filter: blur(15px); //背景模糊设置 */
+      /*-webkit-filter: grayscale(100%);*/
+      /*filter:grayscale(100%); //背景灰度设置*/
+      z-index:-11
+    }
+    source{
+      min-width: 100%;
+      min-height: 100%;
+      height: auto;
+      width: auto;
+    }
+    .quan{
+      padding: 50px;
+    }
+    .lianm{
+      height: 365px;
+      width: 415px;
+      position: absolute;
+      top: 25%;
+      left: 65%;
+      background: rgba(18,59,98,0.87);
+      box-shadow: #083562 0px 0px 20px;
+    }
+    .tubiao{
+      position: absolute;
+      top: -33%;
+      left: 9%;
+      height: 200px;
+    }
+    .hao{
+      font-size: 26px;
+      font-weight: bolder;
+      color: #ebe966;
+      margin-bottom: 5px;
+    }
+    .zhan{
+      margin: 0 0 20px;
+    }
+    .zhan input,.mima input{
+      width: 278px;
+      padding: 8px 10px;
+      border: 1px solid #0b1c20;
+      background: #1a1d21;
+      color: white;
+      font-size: 16px;
+      outline: none;
+    }
+    .mima{
+      margin: 0px 0px 20px;
+    }
+    .zhuc{
+      width: 300px;
+      margin: 45px 0 0;
+      text-align: center;
+    }
+    .jinr{
+      padding: 7px;
+      width: 160px;
+      display: inline-block;
+      background: #710200;
+      font-size: 23px;
+      text-align: center;
+      color: #dd975c;
+      text-decoration: none;
+      box-shadow:-2px 5px 5px #600;
+      font-weight: bolder;
+      cursor: pointer;
+      border: 2px solid #876e4f;
+      outline: #710200;
+    }
+  </style>
+</head>
+<body>
+<video id="v1" autoplay loop>
+  <source src="https://hnxx.oss-cn-shanghai.aliyuncs.com/static/teaching/game/video/jie.mp4" type="video/mp4"  />
+</video>
+<img src="//game.gtimg.cn/images/lol/v3/logo-public.png" width="167" height="60" alt="英雄联盟">
+<div class="lianm">
+  <img src="" class="tubiao" alt="">
+  <form action="login" method="post">
+
+    <div class="quan">
+      <div class="zhan">
+        <div class="hao">QQ账号:</div>
+        <input type="text" name="username" id="username" placeholder="请输入账号">
+      </div>
+      <div class="mima">
+        <div class="hao">QQ密码:</div>
+        <input type="password" name="password" id="password" placeholder="请输入密码">
+      </div>
+      <div class="zhuc">
+        <button class="jinr">
+          进入游戏
+        </button>
+      </div>
+    </div>
+  </form>
+</div>
+</body>
+</html>

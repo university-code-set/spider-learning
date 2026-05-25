@@ -1,0 +1,120 @@
+by.Pablo Neruda
+contents:I love you without knowing how, or when, or from where. I love you simply, without problems or pride: I love you in this way because I do not know any other way of loving but this, in which there is no I or you, so intimate that your hand upon my chest is my hand, so intimate that when I fall asleep your eyes close.
+tags:['love', 'poetry']
+
+by.Ralph Waldo Emerson
+contents:For every minute you are angry you lose sixty seconds of happiness.
+tags:['happiness']
+
+by.Mother Teresa
+contents:If you judge people, you have no time to love them.
+tags:['attributed-no-source']
+
+by.Garrison Keillor
+contents:Anyone who thinks sitting in church can make you a Christian must also think that sitting in a garage can make you a car.
+tags:['humor', 'religion']
+
+by.Jim Henson
+contents:Beauty is in the eye of the beholder and it may be necessary from time to time to give a stupid or misinformed beholder a black eye.
+tags:['humor']
+
+by.Dr. Seuss
+contents:Today you are You, that is truer than true. There is no one alive who is Youer than You.
+tags:['comedy', 'life', 'yourself']
+
+by.Albert Einstein
+contents:If you want your children to be intelligent, read them fairy tales. If you want them to be more intelligent, read them more fairy tales.
+tags:['children', 'fairy-tales']
+
+by.J.K. Rowling
+contents:It is impossible to live without failing at something, unless you live so cautiously that you might as well not have lived at all - in which case, you fail by default.
+tags:[]
+
+by.Albert Einstein
+contents:Logic will get you from A to Z; imagination will get you everywhere.
+tags:['imagination']
+
+by.Bob Marley
+contents:One good thing about music, when it hits you, you feel no pain.
+tags:['music']
+
+by.Albert Einstein
+contents:The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.
+tags:['change', 'deep-thoughts', 'thinking', 'world']
+
+by.J.K. Rowling
+contents:It is our choices, Harry, that show what we truly are, far more than our abilities.
+tags:['abilities', 'choices']
+
+by.Albert Einstein
+contents:There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.
+tags:['inspirational', 'life', 'live', 'miracle', 'miracles']
+
+by.Jane Austen
+contents:The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.
+tags:['aliteracy', 'books', 'classic', 'humor']
+
+by.Marilyn Monroe
+contents:Imperfection is beauty, madness is genius and it&#39;s better to be absolutely ridiculous than absolutely boring.
+tags:['be-yourself', 'inspirational']
+
+by.Albert Einstein
+contents:Try not to become a man of success. Rather become a man of value.
+tags:['adulthood', 'success', 'value']
+
+by.André Gide
+contents:It is better to be hated for what you are than to be loved for what you are not.
+tags:['life', 'love']
+
+by.Thomas A. Edison
+contents:I have not failed. I&#39;ve just found 10,000 ways that won&#39;t work.
+tags:['edison', 'failure', 'inspirational', 'paraphrased']
+
+by.Eleanor Roosevelt
+contents:A woman is like a tea bag; you never know how strong it is until it&#39;s in hot water.
+tags:['misattributed-eleanor-roosevelt']
+
+by.Steve Martin
+contents:A day without sunshine is like, you know, night.
+tags:['humor', 'obvious', 'simile']
+
+by.Marilyn Monroe
+contents:This life is what you make it. No matter what, you&#39;re going to mess up sometimes, it&#39;s a universal truth. But the good part is you get to decide how you&#39;re going to mess it up. Girls will be your friends - they&#39;ll act like it anyway. But just remember, some come, some go. The ones that stay with you through everything - they&#39;re your true best friends. Don&#39;t let go of them. Also remember, sisters make the best friends in the world. As for lovers, well, they&#39;ll come and go too. And baby, I hate to say it, most of them - actually pretty much all of them are going to break your heart, but you can&#39;t give up because if you give up, you&#39;ll never find your soulmate. You&#39;ll never find that half who makes you whole and that goes for everything. Just because you fail once, doesn&#39;t mean you&#39;re gonna fail at everything. Keep trying, hold on, and always, always, always believe in yourself, because if you don&#39;t, then who will, sweetie? So keep your head high, keep your chin up, and most importantly, keep smiling, because life&#39;s a beautiful thing and there&#39;s so much to smile about.
+tags:['friends', 'heartbreak', 'inspirational', 'life', 'love', 'sisters']
+
+by.J.K. Rowling
+contents:It takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends.
+tags:['courage', 'friends']
+
+by.Albert Einstein
+contents:If you can&#39;t explain it to a six year old, you don&#39;t understand it yourself.
+tags:['simplicity', 'understand']
+
+by.Bob Marley
+contents:You may not be her first, her last, or her only. She loved before she may love again. But if she loves you now, what else matters? She&#39;s not perfect—you aren&#39;t either, and the two of you may never be perfect together but if she can make you laugh, cause you to think twice, and admit to being human and making mistakes, hold onto her and give her the most you can. She may not be thinking about you every second of the day, but she will give you a part of her that she knows you can break—her heart. So don&#39;t hurt her, don&#39;t change her, don&#39;t analyze and don&#39;t expect more than she can give. Smile when she makes you happy, let her know when she makes you mad, and miss her when she&#39;s not there.
+tags:['love']
+
+by.Dr. Seuss
+contents:I like nonsense, it wakes up the brain cells. Fantasy is a necessary ingredient in living.
+tags:['fantasy']
+
+by.Douglas Adams
+contents:I may not have gone where I intended to go, but I think I have ended up where I needed to be.
+tags:['life', 'navigation']
+
+by.Elie Wiesel
+contents:The opposite of love is not hate, it&#39;s indifference. The opposite of art is not ugliness, it&#39;s indifference. The opposite of faith is not heresy, it&#39;s indifference. And the opposite of life is not death, it&#39;s indifference.
+tags:['activism', 'apathy', 'hate', 'indifference', 'inspirational', 'love', 'opposite', 'philosophy']
+
+by.Friedrich Nietzsche
+contents:It is not a lack of love, but a lack of friendship that makes unhappy marriages.
+tags:['friendship', 'lack-of-friendship', 'lack-of-love', 'love', 'marriage', 'unhappy-marriage']
+
+by.Mark Twain
+contents:Good friends, good books, and a sleepy conscience: this is the ideal life.
+tags:['books', 'contentment', 'friends', 'friendship', 'life']
+
+by.Allen Saunders
+contents:Life is what happens to us while we are making other plans.
+tags:['fate', 'life', 'misattributed-john-lennon', 'planning', 'plans']
+
